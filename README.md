@@ -18,7 +18,19 @@ Prototipo de mi trabajo de titulación. Usa un flujo multiagente y generación a
 
 **Angular · Python · FastAPI · LLMs · RAG**
 
-### Más código para explorar
+### [Monitor IoT](https://github.com/JhustynC/iot-monitoring-system) · Datos en tiempo real
+
+Sensores simulados en Python publican mediciones en Kafka. Un servicio en Node.js las envía por Socket.IO a un panel React. El repositorio incluye un diagrama del flujo y un entorno local con Docker Compose.
+
+**Python · Kafka · TypeScript · React · Docker Compose**
+
+### [MDA Studio](https://github.com/JhustynC/mda-studio) · Aplicaciones a partir de modelos
+
+Proyecto académico que transforma modelos de procesos y catálogos CRUD en aplicaciones web autónomas. La demostración incluye gestión de laboratorio, inventario, préstamos y compras. Se puede abrir en el navegador desde el ZIP del repositorio.
+
+**JavaScript · Modelado de aplicaciones · Generación de código**
+
+## Otras muestras de código
 
 - **[API de tareas](https://github.com/JhustynC/07-Rest-Web)** · API REST con Express, Prisma y PostgreSQL, con pruebas de rutas.
 - **[Country App](https://github.com/JhustynC/Country-App-Angular19)** · Aplicación Angular para explorar países, con búsquedas y rutas compartibles.
