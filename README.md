@@ -2,7 +2,7 @@
 
 Desarrollo interfaces, APIs y herramientas de automatización con **Angular, TypeScript y Python**. He trabajado desde el diseño de la interfaz y la base de datos hasta el despliegue con Docker Compose.
 
-[Ver ICEPLAY en producción](https://iceplay.pro/) · [LinkedIn](https://www.linkedin.com/in/jhustyn-carvajal-b82101237/)
+[LinkedIn](https://www.linkedin.com/in/jhustyn-carvajal-b82101237/)
 
 ## Proyectos destacados
 
