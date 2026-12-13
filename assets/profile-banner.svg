@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="352" viewBox="0 0 1280 352" role="img" aria-labelledby="title">
+  <title id="title">Jhustyn Carvajal, desarrollador web full stack</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2=".95" gradientUnits="objectBoundingBox">
+      <stop stop-color="#122743"/>
+      <stop offset=".58" stop-color="#101e33"/>
+      <stop offset="1" stop-color="#101e2c"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7aa8ff"/>
+      <stop offset="1" stop-color="#66deb9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c4dfff" stroke-opacity=".13"/>
+    </pattern>
+    <mask id="grid-mask">
+      <linearGradient id="fade"><stop offset=".35" stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient>
+      <rect width="1280" height="352" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="card"><rect width="1280" height="352" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="352" fill="url(#background)"/>
+    <rect width="1280" height="352" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <rect x="1" y="1" width="1278" height="350" rx="29" fill="none" stroke="#a6caff" stroke-opacity=".27" stroke-width="2"/>
+    <path d="M68 78h35" stroke="#6de3bb" stroke-width="4" stroke-linecap="round"/>
+    <text x="68" y="174" fill="#f5f9ff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="70" letter-spacing="-2">Jhustyn Carvajal</text>
+    <text x="71" y="230" fill="#b9d1f3" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="500">Desarrollo web full stack</text>
+    <text x="72" y="285" fill="#83e6c5" font-family="Segoe UI, Arial, sans-serif" font-size="26">Cuenca, Ecuador</text>
+    <g transform="translate(885 53)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-16 44h84m134 0h74m-141 33v45m-112 38H-8m102 0h33m80 0h24m-64 36v38m32 16h64" fill="none" stroke="#6392c5" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M135 77v45m-41 38h33m80 0h24m-64 36v38" fill="none" stroke="url(#wire)" stroke-width="3"/>
+      <rect x="69" y="8" width="133" height="69" rx="12" fill="#172c4a" stroke="#78a7fa" stroke-width="2"/>
+      <path d="M70 24h131m-91 17-8 8 8 8m35-16 8 8-8 8m-22 3 12-22" fill="none" stroke="#8cb8ff" stroke-width="2"/>
+      <circle cx="134" cy="100" r="4" fill="#82dddb"/>
+      <rect x="13" y="138" width="80" height="46" rx="10" fill="#152d47" stroke="#5e8fc9" stroke-width="2"/>
+      <rect x="231" y="138" width="80" height="46" rx="10" fill="#152d47" stroke="#5e8fc9" stroke-width="2"/>
+      <path d="M31 154h40m-40 12h23m195-12h40m-40 12h23" stroke="#7ea7d2" stroke-width="2" opacity=".75"/>
+      <rect x="127" y="122" width="80" height="75" rx="13" fill="#173847" stroke="#70e0bb" stroke-width="2"/>
+      <path d="M149 159h36m-25-10-11 10 11 10m14-20 11 10-11 10" fill="none" stroke="#88efd0" stroke-width="2.5"/>
+      <ellipse cx="167" cy="235" rx="32" ry="10" fill="#1c4651" stroke="#70e0bb" stroke-width="2"/>
+      <path d="M135 235v25c0 5 15 10 32 10s32-5 32-10v-25m-64 12c0 5 15 10 32 10s32-5 32-10" fill="none" stroke="#70e0bb" stroke-width="2"/>
+      <circle cx="276" cy="44" r="4" fill="#7eaaff"/><circle cx="263" cy="250" r="4" fill="#70e0bb"/>
+    </g>
+  </g>
+</svg>
