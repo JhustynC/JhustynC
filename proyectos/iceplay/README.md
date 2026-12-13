@@ -17,7 +17,7 @@ Los organizadores pueden preparar calendarios y cruces, gestionar equipos y publ
 
 ## Alcance
 
-ICEPLAY se utilizó en **dos campeonatos universitarios**: un torneo de la Universidad de Cuenca y el campeonato interno de Computación. Para 2027 está previsto ampliar su uso a más universidades.
+ICEPLAY se utilizó en **dos campeonatos universitarios**, uno de la Universidad de Cuenca y el otro interno de Computación. Para 2027 está previsto ampliar su uso a más universidades.
 
 ## Capturas
 
