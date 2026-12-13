@@ -39,10 +39,12 @@ Proyecto académico que transforma modelos de procesos y catálogos CRUD en apli
 | **Frameworks web** | <img src="./assets/stack/angular.png" alt="" width="41">&nbsp;&nbsp;<img src="./assets/stack/express.png" alt="" width="33">&nbsp;&nbsp;<img src="./assets/stack/express-alt.webp" alt="" width="30">&nbsp;&nbsp;<img src="./assets/stack/nestjs.png" alt="" width="32">&nbsp;&nbsp;<img src="./assets/stack/django.png" alt="" width="34"><br>Angular · Express.js · NestJS · Django |
 | **Bases de datos** | <img src="./assets/stack/postgresql.png" alt="" width="32">&nbsp;&nbsp;<img src="./assets/stack/mongodb-leaf.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/mongodb.png" alt="" width="29"><br>PostgreSQL · MongoDB |
 | **Diseño e interfaces** | <img src="./assets/stack/tailwindcss.png" alt="" width="40">&nbsp;&nbsp;<img src="./assets/stack/daisyui.png" alt="" width="38">&nbsp;&nbsp;<img src="./assets/stack/figma.png" alt="" width="22"><br>Tailwind CSS · daisyUI · Figma |
-| **Desarrollo y organización** | <img src="./assets/stack/git.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/docker.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/thunder-client.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/notion.png" alt="" width="31"><br>Git · Docker · Thunder Client · Notion |
+| **Desarrollo y organización** | <img src="./assets/stack/git.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/docker.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/thunder-client.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/notion.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/clickup.svg" alt="" width="36"><br>Git · Docker · Thunder Client · Notion · ClickUp |
 
 ## Otras muestras de código
 
 - **[API de tareas](https://github.com/JhustynC/07-Rest-Web)** · API REST con Express, Prisma y PostgreSQL, con pruebas de rutas.
 - **[Country App](https://github.com/JhustynC/Country-App-Angular19)** · Aplicación Angular para explorar países, con búsquedas y rutas compartibles.
 - **[LLM Terminal Chat](https://github.com/JhustynC/LLM-Terminal-Chat)** · Chat desde la terminal en TypeScript con la API de Gemini e historial de conversación.
+
+<sub>ClickUp es una marca comercial y de servicio de Mango Technologies, Inc. (DBA ClickUp), registrada en EE. UU. y en otros países.</sub>
