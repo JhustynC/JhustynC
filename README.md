@@ -30,11 +30,16 @@ Proyecto académico que transforma modelos de procesos y catálogos CRUD en apli
 
 **JavaScript · Modelado de aplicaciones · Generación de código**
 
-## Tecnologías principales
+## Tecnologías y herramientas
 
-<p><img src="./assets/stack/angular.png" alt="" width="43">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/typescript.png" alt="" width="34">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/nodejs.png" alt="" width="40">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/python.png" alt="" width="39">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/postgresql.png" alt="" width="34">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/docker.png" alt="" width="39"></p>
-
-Angular · TypeScript · Node.js · Python · PostgreSQL · Docker
+| Área | Tecnologías |
+| --- | --- |
+| **Fundamentos web** | <img src="./assets/stack/html.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/css.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/javascript.png" alt="" width="32">&nbsp;&nbsp;<img src="./assets/stack/typescript.png" alt="" width="32"><br>HTML · CSS · JavaScript · TypeScript |
+| **Lenguajes y entornos** | <img src="./assets/stack/python.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/nodejs.png" alt="" width="37"><br>Python · Node.js |
+| **Frameworks web** | <img src="./assets/stack/angular.png" alt="" width="41">&nbsp;&nbsp;<img src="./assets/stack/express.png" alt="" width="33">&nbsp;&nbsp;<img src="./assets/stack/express-alt.webp" alt="" width="30">&nbsp;&nbsp;<img src="./assets/stack/nestjs.png" alt="" width="32">&nbsp;&nbsp;<img src="./assets/stack/django.png" alt="" width="34"><br>Angular · Express.js · NestJS · Django |
+| **Bases de datos** | <img src="./assets/stack/postgresql.png" alt="" width="32">&nbsp;&nbsp;<img src="./assets/stack/mongodb-leaf.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/mongodb.png" alt="" width="29"><br>PostgreSQL · MongoDB |
+| **Diseño e interfaces** | <img src="./assets/stack/tailwindcss.png" alt="" width="40">&nbsp;&nbsp;<img src="./assets/stack/daisyui.png" alt="" width="38">&nbsp;&nbsp;<img src="./assets/stack/figma.png" alt="" width="22"><br>Tailwind CSS · daisyUI · Figma |
+| **Desarrollo y organización** | <img src="./assets/stack/git.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/docker.png" alt="" width="37">&nbsp;&nbsp;<img src="./assets/stack/thunder-client.png" alt="" width="31">&nbsp;&nbsp;<img src="./assets/stack/notion.png" alt="" width="31"><br>Git · Docker · Thunder Client · Notion |
 
 ## Otras muestras de código
 
