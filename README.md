@@ -12,6 +12,8 @@ Plataforma web para organizar torneos, publicar calendarios y seguir resultados 
 
 **Angular · TypeScript · Node.js · Express · PostgreSQL · Docker Compose**
 
+[Ver ficha visual de ICEPLAY](./proyectos/iceplay/README.md)
+
 ### [ReqLab](https://github.com/JhustynC/reqlab) · Ingeniería de requisitos con IA
 
 Prototipo de mi trabajo de titulación. Usa un flujo multiagente y generación aumentada por recuperación (RAG) para convertir documentos en requisitos e historias de usuario vinculados con los fragmentos que los sustentan.
