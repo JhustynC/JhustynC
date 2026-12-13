@@ -1,0 +1,25 @@
+![Jhustyn Carvajal. Desarrollo web full stack desde Cuenca, Ecuador.](./assets/profile-banner.svg)
+
+Desarrollo interfaces, APIs y herramientas de automatización con **Angular, TypeScript y Python**. He trabajado desde el diseño de la interfaz y la base de datos hasta el despliegue con Docker Compose.
+
+[Ver ICEPLAY en producción](https://iceplay.pro/) · [LinkedIn](https://www.linkedin.com/in/jhustyn-carvajal-b82101237/)
+
+## Proyectos destacados
+
+### [ICEPLAY](https://iceplay.pro/) · Gestión de torneos deportivos
+
+Plataforma web para organizar torneos, publicar calendarios y seguir resultados y tablas de posiciones. Implementé la búsqueda de campeonatos, equipos y jugadores, conectando Angular con una API REST en Node.js y PostgreSQL. Administro el servidor privado donde desplegué la plataforma con Docker Compose.
+
+**Angular · TypeScript · Node.js · Express · PostgreSQL · Docker Compose**
+
+### [ReqLab](https://github.com/JhustynC/reqlab) · Ingeniería de requisitos con IA
+
+Prototipo de mi trabajo de titulación. Usa un flujo multiagente y generación aumentada por recuperación (RAG) para convertir documentos en requisitos e historias de usuario vinculados con los fragmentos que los sustentan.
+
+**Angular · Python · FastAPI · LLMs · RAG**
+
+### Más código para explorar
+
+- **[API de tareas](https://github.com/JhustynC/07-Rest-Web)** · API REST con Express, Prisma y PostgreSQL, con pruebas de rutas.
+- **[Country App](https://github.com/JhustynC/Country-App-Angular19)** · Aplicación Angular para explorar países, con búsquedas y rutas compartibles.
+- **[LLM Terminal Chat](https://github.com/JhustynC/LLM-Terminal-Chat)** · Chat desde la terminal en TypeScript con la API de Gemini e historial de conversación.
