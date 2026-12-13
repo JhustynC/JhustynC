@@ -30,6 +30,12 @@ Proyecto académico que transforma modelos de procesos y catálogos CRUD en apli
 
 **JavaScript · Modelado de aplicaciones · Generación de código**
 
+## Tecnologías principales
+
+<p><img src="./assets/stack/angular.png" alt="" width="43">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/typescript.png" alt="" width="34">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/nodejs.png" alt="" width="40">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/python.png" alt="" width="39">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/postgresql.png" alt="" width="34">&nbsp;&nbsp;&nbsp;<img src="./assets/stack/docker.png" alt="" width="39"></p>
+
+Angular · TypeScript · Node.js · Python · PostgreSQL · Docker
+
 ## Otras muestras de código
 
 - **[API de tareas](https://github.com/JhustynC/07-Rest-Web)** · API REST con Express, Prisma y PostgreSQL, con pruebas de rutas.
